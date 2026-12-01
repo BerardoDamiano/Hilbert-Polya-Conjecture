@@ -9,5 +9,5 @@ della buca non `e sufficiente a riprodurre la distribuzione dei livelli di
 Riemann. Utilizzando un problema inverso semiclassico ricaviamo quindi la forma asintotica di un
 potenziale unidimensionale capace di riprodurre la parte liscia della densit`a spettrale. Analizziamo
 inoltre la componente oscillatoria della densit`a e la sua relazione con la formula di Eulero e con le
-lunghezze aritmetiche Lp,r = r log p. Forniamo una decomposizione naturale tra una componente
+lunghezze aritmetiche $L_{p,r} = r log p$. Forniamo una decomposizione naturale tra una componente
 dinamica liscia e una componente aritmetica associata ai numeri primi. 
